@@ -9,4 +9,4 @@ Of course, we can use developers as well! If you know the Java programming langu
 # Get Started
 To get started, you can download the `master` branch of this repository to your computer and start coding. To submit your changes, let us know that you are contributing and we will add you to the Project and create your custom branch. Then, all you will need to do is to commit your changes to your branch, push those changes upstream and create a pull request to let us know that you have changes ready to merge. We will then review your changes and verify your coding style. If everything meets our standards, we will merge your changes into the `master` branch to make them part of our system. However, if your changes do not meet our standards, we will notify you as to how to fix them to bring them into compliance.
 
-*Always* refer to the Wiki page titled, Coding Standards, to be sure that your code will qualify for inclusion in our system.
+*Always* refer to the Wiki page titled, Coding Style, to be sure that your code will qualify for inclusion in our system.
