@@ -46,7 +46,7 @@ Now that you know a bit about us and our Project, please check out the other doc
 
 If you are interested in contributing, please review the Contribute Wiki page for information.
 
-Our coding guidelines are available for review on the Coding Requirements Wiki page.
+Our coding guidelines are available for review on the Coding Style Wiki page.
 
 For reference materials for the EDI transmission sets, please look at our References repository, once it is set up.
 
