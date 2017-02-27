@@ -184,14 +184,16 @@ Using the above cosine example, let's see which looks better:
             return cos(y);
         }
     }
-~~ OR ~~
+~~ OR ~~  
+
     public class DoMath {
         
         public double getCosine(double y) {
             return Math.cos(y);
         }
     }
-~~ OR ~~
+~~ OR ~~  
+
     public class DoMath {
         
         public double getCosine(double y) {
@@ -215,7 +217,8 @@ Alternatively, if you are going to be using a class within your code, you would 
             return this.sb.toString();
         }
     }
-~~ Compared to the more clunky style ~~
+~~ Compared to the more clunky style ~~  
+
     public class StringManipulator {
         private java.lang.StringBuilder sb;
         
